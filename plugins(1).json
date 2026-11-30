@@ -1,0 +1,41 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/LernenDeutschProvider.cs3",
+        "status": 1,
+        "version": 1610261,
+        "name": "Deutsch Lernen",
+        "internalName": "LernenDeutschProvider",
+        "authors": ["BuzGibi"],
+        "description": "Almanca Öğrenme Dersleri Eklentisi.",
+        "repositoryUrl": "https://github.com/LernenDeutsch/Cloudstream",
+        "tvTypes": ["Others"],
+        "language": "tr",
+        "iconUrl": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/logo.png"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/DiziBankProvider.cs3",
+        "status": 1,
+        "version": 1910263,
+        "name": "DiziBank",
+        "internalName": "DiziBankProvider",
+        "authors": ["BuzGibi"],
+        "description": "Türk dizileri arşivi (TeVe2 ve diğer kanallar).",
+        "repositoryUrl": "https://github.com/LernenDeutsch/Cloudstream",
+        "tvTypes": ["TvSeries", "Movie"],
+        "language": "tr",
+        "iconUrl": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/OIP.png"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/MexxxProvider.cs3",
+        "status": 1,
+        "version": 261101,
+        "name": "Mexxx",
+        "internalName": "MexxxProvider",
+        "authors": ["BuzGibi"],
+        "description": "+18 İlk Deneme.",
+        "repositoryUrl": "https://github.com/LernenDeutsch/Cloudstream",
+        "tvTypes": ["TvSeries", "Movie", "Others"],
+        "language": "tr",
+        "iconUrl": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/18-plus-1.png"
+    }
+]
